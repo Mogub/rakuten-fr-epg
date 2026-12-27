@@ -111,42 +111,6 @@
     <display-name lang="fr">Winx Club TV</display-name>
     <icon src="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/6af1dd73-78c7-4a8b-807c-627866664e91.png"></icon>
   </channel>
-  <programme channel="adrenaline-spica-life-fra" start="20261227140000 +0000" stop="20261227150000 +0000">
-    <title lang="fr">Adrenaline Spica Life</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="adrenaline-spica-life-fra" start="20261227150000 +0000" stop="20261227160000 +0000">
-    <title lang="fr">Adrenaline Spica Life</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="adrenaline-spica-life-fra" start="20261227160000 +0000" stop="20261227170000 +0000">
-    <title lang="fr">Adrenaline Spica Life</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="adrenaline-spica-life-fra" start="20261227170000 +0000" stop="20261227180000 +0000">
-    <title lang="fr">Adrenaline Spica Life</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="adrenaline-spica-life-fra" start="20261227180000 +0000" stop="20261227190000 +0000">
-    <title lang="fr">Adrenaline Spica Life</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="adrenaline-spica-life-fra" start="20261227190000 +0000" stop="20261227200000 +0000">
-    <title lang="fr">Adrenaline Spica Life</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">documentaire</category>
-  </programme>
   <programme channel="adrenaline-spica-life-fra" start="20261227200000 +0000" stop="20261227210000 +0000">
     <title lang="fr">Adrenaline Spica Life</title>
     <sub-title lang="fr"></sub-title>
@@ -458,66 +422,6 @@
     <sub-title lang="fr"></sub-title>
     <desc lang="fr"></desc>
     <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227140000 +0000" stop="20261227143000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227143000 +0000" stop="20261227150000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227150000 +0000" stop="20261227153000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227153000 +0000" stop="20261227160000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227160000 +0000" stop="20261227163000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227163000 +0000" stop="20261227170000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227170000 +0000" stop="20261227173000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227173000 +0000" stop="20261227180000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227180000 +0000" stop="20261227183000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227183000 +0000" stop="20261227190000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227190000 +0000" stop="20261227193000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="africanews-fra" start="20261227193000 +0000" stop="20261227200000 +0000">
-    <title lang="fr">Africanews</title>
-    <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
-    <category lang="fr">Actualités</category>
   </programme>
   <programme channel="africanews-fra" start="20261227200000 +0000" stop="20261227203000 +0000">
     <title lang="fr">Africanews</title>
@@ -1044,21 +948,6 @@
     <desc lang="fr">Africanews, est la seule chaine d’information indépendante et internationale offrant une perspective Africaine. Africanews is de enige onafhankelijke nationale en internationale nieuwszender vanuit Afrikaans perspectief.</desc>
     <category lang="fr">Actualités</category>
   </programme>
-  <programme channel="bloomberg-originals-new" start="20261227120005 +0000" stop="20261227140005 +0000">
-    <title lang="fr">Bloomberg Originals</title>
-    <desc lang="fr">Bloomberg Originals</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="bloomberg-originals-new" start="20261227140005 +0000" stop="20261227160005 +0000">
-    <title lang="fr">Bloomberg Originals</title>
-    <desc lang="fr">Bloomberg Originals</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="bloomberg-originals-new" start="20261227160005 +0000" stop="20261227180005 +0000">
-    <title lang="fr">Bloomberg Originals</title>
-    <desc lang="fr">Bloomberg Originals</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
   <programme channel="bloomberg-originals-new" start="20261227180005 +0000" stop="20261227200005 +0000">
     <title lang="fr">Bloomberg Originals</title>
     <desc lang="fr">Bloomberg Originals</desc>
@@ -1193,45 +1082,6 @@
     <title lang="fr">Bloomberg Originals</title>
     <desc lang="fr">Bloomberg Originals</desc>
     <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227120005 +0000" stop="20261227150005 +0000">
-    <title lang="fr">Bloomberg This Weekend</title>
-    <desc lang="fr">The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York.</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227150005 +0000" stop="20261227153005 +0000">
-    <title lang="fr">The Mishal Husain Show</title>
-    <desc lang="fr">Make sense of the world with one essential conversation every weekend. Mishal Husain, one of Britain's best interviewers, brings her signature blend of curiosity and tenacity to weekly conversations with world leaders, business titans and cultural icons, revealing who they really are and how they see the world changing around them.</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227153005 +0000" stop="20261227160005 +0000">
-    <title lang="fr">The David Rubenstein Show: Peer to Peer Conversations</title>
-    <sub-title lang="fr">S12 : E08 John Travolta</sub-title>
-    <desc lang="fr">S12E08 John Travolta, Actor, Writer, Director &amp; Producer</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227160005 +0000" stop="20261227163005 +0000">
-    <title lang="fr">Best of Bloomberg Women, Money &amp; Power Event 2026</title>
-    <desc lang="fr">Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance. This special Bloomberg program highlights the event's biggest interviews and panels, as guests debate the future of investing, banking, the role of women as consumers, owners, and CEOs, and the massive reallocation of capital from traditional business to AI.</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227163005 +0000" stop="20261227170005 +0000">
-    <title lang="fr">Bloomberg Chief Future Officer</title>
-    <sub-title lang="fr">S06 : E01 Kate Gulliver, Wayfair</sub-title>
-    <desc lang="fr">S06EO1 Chief Financial Officers now play a critical role in shaping corporate strategy and positioning organizations to meet future challenges. This episode profiles Wayfair CFO Kate Gulliver, who is leading the home goods retailer's efforts to achieve profitable growth during a challenging period for the housing market -- as well as launching a new initiative to open brick-and-mortar flagship stores.</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227170005 +0000" stop="20261227180005 +0000">
-    <title lang="fr">Bloomberg Wall Street Week</title>
-    <desc lang="fr">A weekly program telling the stories of capitalism from around the world, hosted by David Westin in New York.</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227180005 +0000" stop="20261227183005 +0000">
-    <title lang="fr">The David Rubenstein Show: Peer to Peer Conversations</title>
-    <sub-title lang="fr">S12 : E08 John Travolta</sub-title>
-    <desc lang="fr">S12E08 John Travolta, Actor, Writer, Director &amp; Producer</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227183005 +0000" stop="20261227190005 +0000">
-    <title lang="fr">Bloomberg Next Africa</title>
-    <desc lang="fr">A monthly deep dive into Africa's biggest stories through a Bloomberg lens. Global investors see the continent as one of the top areas for opportunity and growth, and some African nations are well-positioned to be global hubs for development. This show will discuss key steps taken to help deliver on Africa’s quest of bridging the gap with global powers, and track capital flows and the direction of funds amid the underlying political, economic and social developments.</desc>
-  </programme>
-  <programme channel="bloomberg-tv-plus" start="20261227190005 +0000" stop="20261227193005 +0000">
-    <title lang="fr">PAID PROGRAMMING</title>
-    <desc lang="fr">PAID PROGRAMMING</desc>
   </programme>
   <programme channel="bloomberg-tv-plus" start="20261227193005 +0000" stop="20261227200005 +0000">
     <title lang="fr">PAID PROGRAMMING</title>
@@ -1545,78 +1395,6 @@
   <programme channel="bloomberg-tv-plus" start="20261229233005 +0000" stop="20261230000000 +0000">
     <title lang="fr">Best of Bloomberg Women, Money &amp; Power Event 2026</title>
     <desc lang="fr">Bloomberg's Women, Money and Power returns to London for a third year, bringing together some of the most influential female leaders in business and finance. This special Bloomberg program highlights the event's biggest interviews and panels, as guests debate the future of investing, banking, the role of women as consumers, owners, and CEOs, and the massive reallocation of capital from traditional business to AI.</desc>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227133035 +0000" stop="20261227140034 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S01 : E530 Peut-on améliorer sa mémoire</sub-title>
-    <desc lang="fr">Dans un laboratoire de neurosciences de l'Université Paris -Descartes, Fred participe à des tests en réalité virtuelle pour évaluer ses mémoires à court terme et la consolidation de ses souvenirs. Jamy nous explique pourquoi et comment certains événements de notre vie s'oublient très vite, alors que d'autres restent gravés à jamais.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227140034 +0000" stop="20261227143034 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S03 : E159 ENTRE CHIENS ET LOUPS</sub-title>
-    <desc lang="fr">Fred et Jamy nous emmènent à la découverte des loups du Gévaudan. Ils nous ouvrent les portes du parc Sainte Lucie qui abrite 30 loups de Mongolie en semi-liberté.Les loups sont des animaux sociaux dont la vie est extrêmement codifiée. Nous apprenons comment ils chassent, communiquent et se reproduisent. Quelle est la répartition géographique des loups aujourd’hui ? Quelles règles sociales régissent la vie des loups ? Comment s’organisent leurs territoires ? Pourquoi loups et chiens ont-ils l’odorat si développé ? Quel rôle le loup joue-t-il dans la chaîne de prédation ? Qu’est-ce qui rapproche le chien</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227143034 +0000" stop="20261227150024 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S03 : E281 UNE SECONDE VIE POUR NOS POUBELLES</sub-title>
-    <desc lang="fr">Des bouteilles de plastique qui se transforment en vêtements, des épluchures et des pots de yaourt qui chauffent nos maisons, des ordinateurs qui se métamorphosent en lingots d'or… Tout cela peut paraître bien anodin ! Et pourtant, la valorisation des déchets permet de formidables économies d'énergie. Surtout, en réduisant les émissions de gaz à effets de serre, elle contribue à la lutte contre le réchauffement climatique qui menace aujourd'hui notre planète. Fred, Jamy et Sabine nous font découvrir la seconde vie de tous ces objets qui atterrissent dans nos poubelles… Ils nous expliquent pourquoi, derrière des gestes simples de tri quotidien, se cachent de vrais enjeux pour notre planète.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227150024 +0000" stop="20261227153026 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S03 : E287 PNEUS : sorciers mettent la pression</sub-title>
-    <desc lang="fr">C’est crevant la vie d’un pneu ! Sur une longue vie de 40 000 km, il faut savoir économiser sa gomme sans jamais relâcher la pression, garder une tenue irréprochable pour enchaîner les bornes et les virages, tout en résistant aux freinages intempestifs. Et pour rester dans la course, il faut encore s’accrocher farouchement au bitume, et ce par tous les temps, sans se dégonfler au moindre clou ! Fred, Jamy, Sabine… et Marcel mettent la gomme pour nous expliquer tous les détails de la dure vie du pneu. Quels progrès a-t-on fait depuis l’invention de la chambre à air des frères Michelin ? Avec quels matériaux fabrique-t-on les pneus d’aujourd’hui ? Qu'est-ce qui assure leur adhérence et leur...</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227153026 +0000" stop="20261227160226 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S03 : E166 CHÂTEAUX DE LA LOIRE (la renaissance)</sub-title>
-    <desc lang="fr">Voilà Fred et Jamy projetés à Amboise, puis à Chambord, à l’époque de Charles VIII et de François 1er ! Ils nous parlent des châteaux de la Loire à l’époque de la Renaissance. Pour découvrir la vie quotidienne à la cour, ils ont créé une véritable mise en scène qui retrace les heures de gloire de ces lieux mythiques. L’occasion pour nous de réviser un peu d’histoire autour de cette période si riche en innovations artistiques, intellectuelles et techniques… Qui sont les souverains qui ont régné sur cette période de l’histoire ? A quoi reconnaît-on un château Renaissance ? Pourquoi a-t-on construit près de 1000 châteaux tout au long de la vallée de la Loire ? Quel rôle la France a-t-elle...</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227160226 +0000" stop="20261227163234 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S02 : E405 Les sorciers jouent Robinson Crusoë</sub-title>
-    <desc lang="fr">Ce n’est pas sur une île déserte, mais dans les Alpes de Hautes Provence que Fred et Jamy partent jouer les Robinsons Crusoé. Et c’est plus précisément au milieu de la Nature sauvage des Gorges du Verdon, que Jamy et Marcel vont larguer Fred, pour une véritable opération de survie. Notre animateur vedette est-il capable de se débrouiller seul, loin de la civilisation ? Comment va t-il s’orienter, se nourrir, trouver de l’eau? Fred livré à lui-même dans les gorges du Verdon, c’est la télé-réalité version C’est Pas Sorcier. MISSIONS : Fred et Jamy nous montrent comment, grâce à quelques connaissances pratiques et à d’ingénieux bricolages, il est possible de se débrouiller –et de survivre-...</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227163234 +0000" stop="20261227170239 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S02 : E406 AUX CHAMPS ELYSEES… Histoire de la plus belle avenue du monde</sub-title>
-    <desc lang="fr">Depuis 1880, elle accueille le défilé militaire du 14 juillet. En août 1944, à la Libération de Paris, la foule s'y presse pour fêter le général De Gaulle. Et en juillet 1998, une marée humaine s'y réunit pour célébrer la victoire de la France en coupe du monde de football. Cette semaine, Sabine et Jamy s'attaquent à l'histoire de l'une des plus célèbres avenues du monde : l'avenue des Champs Elysées.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227170239 +0000" stop="20261227173254 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S02 : E353 TERRE VUE DE L‘ESPACE</sub-title>
-    <desc lang="fr">Des dizaines de satellites tournent au-dessus de nos têtes, l'oeil rivé sur notre planète. Continent après continent, ville après ville, ils en explorent les moindres détails. Certains nous renseignent sur les bouleversements du climat, d'autres cartographient les fonds marins, tandis que d'autres encore sont spécialisés dans la chasse à la déforestation...Sabine et Jamy se penchent sur les missions de ces satellites d'observation. En s'appuyant sur les magnifiques clichés de notre Terre vue de l'espace, ils nous font découvrir la multitude des tâches qui leur incombent.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227173254 +0000" stop="20261227180309 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S02 : E296 ISLANDE, TERRE DE GLACE ET DE FEU</sub-title>
-    <desc lang="fr">Des geysers qui projettent leurs gerbes d'eau brûlante à travers les airs, des volcans qui entrent en éruption sous un glacier, un lac où flottent des icebergs, des fjords étrangement sculptés par la glace…Cette île aux paysages uniques au monde a été façonnée par des volcans surgis de l'océan, il y a vingt millions d'années. Aujourd'hui encore, le feu et l'eau continuent de s'y livrer bataille, faisant de l'Islande une terre en perpétuelle évolution.Sous les tiraillements et les hoquets des profondeurs de notre planète, l'île s'agrandit, se creuse, se boursoufle et parfois – avec ses terribles éruptions volcaniques - se met en colère Accompagnés de Jean-Marie Dautria – un scientifique...</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227180309 +0000" stop="20261227183306 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S01 : E547 Thau : une lagune fragile</sub-title>
-    <desc lang="fr">Aux pieds de la ville de Sète, s’étend l’un des joyaux de la mer Méditerranée : l’étang de Thau. Cette lagune est un véritable incubateur où la vie apparaît dans les moindres profondeurs. Ce site exceptionnel de part sa biodiversité est source de nourriture pour de nombreuses espèces animales et végétales. L’homme a également su tirer profit de ses richesses. Mais cette lagune, si belle, est fragile. La moindre perturbation et c’est toute la biodiversité qui s’en trouve modifiée voire menacée.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227183306 +0000" stop="20261227190307 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S01 : E527 Du Solaire au pays de l'or noir</sub-title>
-    <desc lang="fr">De plus en plus de projets sur l’énergie solaire voient le jour à travers le monde. Mais cette énergie propre qui a le vent en poupe est elle la solution à nos besoins énergétiques ? Pour le savoir Fred se rend aux Emirats Arabes Unis où le pays a misé depuis quelques années sur l’essor des énergies renouvelables. En plein milieu du désert, à 120 kilomètres de la capitale Abou Dhabi, Fred nous fait découvrir SHAMS 1, la plus grande centrale solaire du Moyen Orient. En cours de construction cette centrale pourra alimenter 30 000 foyers en électricité.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="c-est-pas-sorcier" start="20261227190307 +0000" stop="20261227193305 +0000">
-    <title lang="fr">C'est Pas Sorcier</title>
-    <sub-title lang="fr">S01 : E550 Réparer l'œil : un défi pour demain</sub-title>
-    <desc lang="fr">Rendre la vue à ceux qui l’ont perdue : c’est l’un des grands défis que la médecine pourrait bien résoudre prochainement. Sabine a poussé les portes de l’Institut de la Vision, à Paris. Lunettes intelligentes qui compensent les pertes visuelles des malvoyants, implants rétiniens qui restituent des messages visuels à ceux qui ne voyaient plus, thérapies géniques qui permettront peut-être de réparer l’oeil quand il ne marche plus... En compagnie des médecins-chercheurs et de leurs patients, elle nous fait présentent quelques-unes des grandes innovations de la médecine de l’oeil.</desc>
-    <category lang="fr">documentaire</category>
   </programme>
   <programme channel="c-est-pas-sorcier" start="20261227193305 +0000" stop="20261227200303 +0000">
     <title lang="fr">C'est Pas Sorcier</title>
@@ -2236,51 +2014,6 @@
     <desc lang="fr">Fred, Jamy et Sabine sont au Château de Versailles. Ils nous font découvrir le somptueux parc que Le Nôtre dessina en l'honneur d'un roi alors tout puissant – Louis XIV, le Roi Soleil. Dans les jardins de Versailles, tout est démesure. Plus de 300 statues, 24 hectares de canaux, des centaines de milliers d'arbres... Par une savante combinaison de terrasses, de bosquets et de miroirs d'eau, Le Nôtre joue sans cesse sur les règles de la perspective et ses effets d'optique pour perdre son visiteur au cours de sa promenade. C'est pas sorcier nous raconte comment l'art et la science du 17ème siècle ont été mis au service d'un projet pharaonique qui deviendra l'un des plus beaux exemples de...</desc>
     <category lang="fr">documentaire</category>
   </programme>
-  <programme channel="cgtn" start="20261227133001 +0000" stop="20261227140001 +0000">
-    <title lang="fr">The World Today</title>
-    <desc lang="fr">The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the world's top stories as they happen.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227140001 +0000" stop="20261227143001 +0000">
-    <title lang="fr">Assignment Asia</title>
-    <desc lang="fr">Assignment Asia is a current affairs program that takes an in-depth look at stories from all over Asia.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227143001 +0000" stop="20261227150001 +0000">
-    <title lang="fr">The World Today</title>
-    <desc lang="fr">The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the world's top stories as they happen.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227150001 +0000" stop="20261227153001 +0000">
-    <title lang="fr">Inheritors</title>
-    <desc lang="fr">Inheritors is a multi-media product from CGTN that shines a light on China’s rich Intangible Cultural Heritage. Each 30-minute TV edition is hosted by a long-term expatriate in China who has a unique understanding of the country’s culture. He or she will introduce viewers to people who are dedicating their lives to its protection, inheritance, innovation, development and promotion.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227153001 +0000" stop="20261227160001 +0000">
-    <title lang="fr">The World Today</title>
-    <desc lang="fr">The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the world's top stories as they happen.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227160001 +0000" stop="20261227163001 +0000">
-    <title lang="fr">The Agenda</title>
-    <desc lang="fr">A weekly talk-show looking beyond the headlines and “accepted wisdom” to find the real story. Hosted by award-winning journalist and presenter Stephen Cole, The Agenda  quite simply sets The Agenda . You won’t find the same-old talking heads recycling platitudes; instead thought-provoking guests to debate and explore key issues of today’s world. Using virtual reality graphics to bring subjects to life, Stephen will navigate through subjects ranging from “Prove That Climate Change Exists”  to “Who Will Win the Race to Space”. Opposing views will be given opportunity to flourish and develop into a meaningful conversation.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227163001 +0000" stop="20261227170001 +0000">
-    <title lang="fr">Africa Live</title>
-    <desc lang="fr">Africa Live is a news program that focuses on African issues and issues related to this diverse continent. CGTN's Nairobi-based broadcast center produces Africa Live.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227170001 +0000" stop="20261227173001 +0000">
-    <title lang="fr">Talk Africa</title>
-    <desc lang="fr">Talk Africa is a weekly discussion show that brings the most influential voices in Africa to the world.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn" start="20261227173001 +0000" stop="20261227193001 +0000">
-    <title lang="fr">Sports Scene</title>
-    <desc lang="fr">Sports Scene brings you closer to all the action from all corners of the world, with highlights from across Europe, North America and China's top sports leagues.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
   <programme channel="cgtn" start="20261227193001 +0000" stop="20261227200001 +0000">
     <title lang="fr">Biz Talk</title>
     <desc lang="fr">A groundbreaking 30-minute interview show, giving an in-depth look into how top companies around the world conduct business and how policymakers view the fast-changing world economy. It presents 360 degree profiles of industry movers and shakers, tech mavericks and policymakers, and drills down on the stories behind their success, to give you clarity on what’s happening in every facet of business.</desc>
@@ -2766,51 +2499,6 @@
     <desc lang="fr">Rediscovering China is a half-hour documentary program on CGTN. Each edition offers unique insight into various aspects of life in China today. With unrivalled access to the country's people and places, the program aims to show the global audience an inclusive and vigorous China.</desc>
     <category lang="fr">Asian</category>
   </programme>
-  <programme channel="cgtn-documentary" start="20261227133001 +0000" stop="20261227140001 +0000">
-    <title lang="fr">Pixel Collage</title>
-    <desc lang="fr">A well-crafted collage of selected short documentaries telling stories about all aspects of China! People, technology, culture, and wildlife, all are showcased in Internet-friendly form.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227140001 +0000" stop="20261227150001 +0000">
-    <title lang="fr">Today’s Top Pick</title>
-    <desc lang="fr">Documentaries in this slot are rebroadcasts of our most-viewed and most popular stories of the season. They feature important social, economic, environmental or other policy-driven issues, affecting lives nationwide or simply in one small village. A broad selection of top productions by Chinese top documentary producers.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227150001 +0000" stop="20261227153001 +0000">
-    <title lang="fr">Humanities and Geography</title>
-    <desc lang="fr">A strand devoted to the nature and wildlife of China, the people who lived alongside them, and the great and diverse landscapes with which they all contend.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227153001 +0000" stop="20261227160001 +0000">
-    <title lang="fr">Living China</title>
-    <desc lang="fr">Real life stories told from the personal perspective. Moving, dramatic, sorrows and joys, expressed emphatically and expressed quietly. Watch closely to see and understand the real China as it is lived.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227160001 +0000" stop="20261227170001 +0000">
-    <title lang="fr">Special Edition</title>
-    <desc lang="fr">Prestige Chinese documentary production, tackling serious subjects with the best cinematography, editing, and all round production values with a unique Chinese perspective.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227170001 +0000" stop="20261227173001 +0000">
-    <title lang="fr">Journeys and Discoveries</title>
-    <desc lang="fr">A documentary series showcasing the history of China and its people.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227173001 +0000" stop="20261227180001 +0000">
-    <title lang="fr">History in the Frame</title>
-    <desc lang="fr">A documentary series featuring historical and archaeological exploration.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227180001 +0000" stop="20261227190001 +0000">
-    <title lang="fr">Best Eats</title>
-    <desc lang="fr">Food connects people! A feast for the eyes that spotlights the cuisines of China in a way that’s bound to set the mouths of the whole globe watering!</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-documentary" start="20261227190001 +0000" stop="20261227193001 +0000">
-    <title lang="fr">Youthful China</title>
-    <desc lang="fr">The youth of a country is the future of that country. A series of documentaries focusing on the younger generation of China in which you get to see what they are achieving and what makes them tick!</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
   <programme channel="cgtn-documentary" start="20261227193001 +0000" stop="20261227200001 +0000">
     <title lang="fr">Pixel Collage</title>
     <desc lang="fr">A well-crafted collage of selected short documentaries telling stories about all aspects of China! People, technology, culture, and wildlife, all are showcased in Internet-friendly form.</desc>
@@ -3145,36 +2833,6 @@
     <title lang="fr">History in the Frame</title>
     <desc lang="fr">A documentary series featuring historical and archaeological exploration.</desc>
     <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="cgtn-fr" start="20261227133001 +0000" stop="20261227140001 +0000">
-    <title lang="fr">Secrets de chef</title>
-    <desc lang="fr">« Secrets de chef » est un programme culinaire réalisé par la chaine CGTN-français. Dans chaque épisode, en compagnie de maîtres queux, la présentatrice fait connaître aux téléspectateurs francophones des recettes, des astuces, ainsi que la culture qui y est liée. Depuis le lancement du programme, plusieurs séries ont été réalisées, notamment « Chez l’habitant », « Les recettes de quatre saisons selon la MTC », « Recettes du restaurant Cuihe de l’enseigne Tongrentang », « Spécialités culinaires de Liyang » et « Gastronomie dans le CBD de Bejing ».</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn-fr" start="20261227140001 +0000" stop="20261227144501 +0000">
-    <title lang="fr">Documentaire</title>
-    <desc lang="fr">Ce programme vous emmène vers une destination lointaine et ouvre une fenêtre sur les civilisations chinoises, leurs coutumes et leurs traditions populaires. L’objectif est simple : découvrir et comprendre une culture tout en explorant des régions aux paysages enchanteurs.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn-fr" start="20261227144501 +0000" stop="20261227153001 +0000">
-    <title lang="fr">Feuilletons</title>
-    <desc lang="fr">Des feuilletons de production chinoise donnent un aperçu de la culture populaire chinoise, des aspirations et de l’attitude des Chinois face à la vie.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn-fr" start="20261227153001 +0000" stop="20261227161501 +0000">
-    <title lang="fr">Feuilletons</title>
-    <desc lang="fr">Des feuilletons de production chinoise donnent un aperçu de la culture populaire chinoise, des aspirations et de l’attitude des Chinois face à la vie.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn-fr" start="20261227161501 +0000" stop="20261227183001 +0000">
-    <title lang="fr">L'Empire des saveurs</title>
-    <desc lang="fr">« L’empire des saveurs » se veut être une porte vers les mille et un délices de la Chine gastronomique. Cette émission donne l’eau à la bouche et dévoile quelques-uns des grands mystères qui planent au-dessus de la cuisine chinoise aussi riche que diverse.</desc>
-    <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="cgtn-fr" start="20261227183001 +0000" stop="20261227190001 +0000">
-    <title lang="fr">Dok Dok</title>
-    <desc lang="fr">« Dok Dok》, l’émission quotidienne de documentaires convergents. Avec des images léchées, ce programme offre une vision globale des charmes de la Chine contemporaine. S'appuyant sur des expressions familières aux francophones du monde entier, 《Dok Dok》 vous guide à la rencontre du peuple chinois, pour toucher sa culture et explorer les plus belles histoires de Chine. Avec ce programme, vous pourrez également apprécier les avancées de l’humanité dans ses échanges et l'apprentissage mutuel entre les différentes cultures.</desc>
-    <category lang="fr">Asian</category>
   </programme>
   <programme channel="cgtn-fr" start="20261227190001 +0000" stop="20261227200001 +0000">
     <title lang="fr">Panorama</title>
@@ -3605,90 +3263,6 @@
     <title lang="fr">Cartoons</title>
     <desc lang="fr">Les dessins animés proposés par « Cartoons » nous emmènent dans un monde coloré, plein d’humour et d’aventures. Ils promettent d’être divertissants tout en étant bénéfiques pour l’éducation de nos enfants.</desc>
     <category lang="fr">Asian</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227133725 +0000" stop="20261227140409 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E79 MICHAEL 39 ANS, VIT CHEZ MAMAN</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227140409 +0000" stop="20261227142644 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E80 MES CHIENS PASSENT AVANT MES ENFANTS</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227142644 +0000" stop="20261227145522 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E81 JE VEUX QUE TU M'AIMES COMME JE SUIS</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227145522 +0000" stop="20261227151725 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E82 Prouves-moi que tu m'aimes</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227151725 +0000" stop="20261227154946 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E83 Je suis une maniaque du nettoyage.</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227154946 +0000" stop="20261227161012 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E84 Je mène ma famille a la baguette</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227161012 +0000" stop="20261227164554 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E85 Un couple au bord de la rupture</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227164554 +0000" stop="20261227171113 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E86 Je veux que maman s'occupe de nous</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227171113 +0000" stop="20261227174236 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E87 Dur dur d'être maman !</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227174236 +0000" stop="20261227180351 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E88 Ma femme est colérique</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227180351 +0000" stop="20261227183447 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E89 Je veux vaincre mon hadicap</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227183447 +0000" stop="20261227190102 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E90 A la recherche de mon frere</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227190102 +0000" stop="20261227191955 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E91 A nous les vacances</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="confessions-intimes" start="20261227191955 +0000" stop="20261227194242 +0000">
-    <title lang="fr">Confessions Intimes</title>
-    <sub-title lang="fr">S2:E92 Je ne veux plus etre la joujou de ma femme</sub-title>
-    <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
-    <category lang="fr">documentaire</category>
   </programme>
   <programme channel="confessions-intimes" start="20261227194242 +0000" stop="20261227200756 +0000">
     <title lang="fr">Confessions Intimes</title>
@@ -4314,42 +3888,6 @@
     <desc lang="fr">Émission de télévision qui suit des personnes qui ont un problème de comportement (Jalousie, obsession, TOC, enfants ingérables...) et les aide à s'améliorer.</desc>
     <category lang="fr">documentaire</category>
   </programme>
-  <programme channel="crime-history-fra" start="20261227134001 +0000" stop="20261227143301 +0000">
-    <title lang="fr">Décompte Mortel</title>
-    <sub-title lang="fr">S01 : E16 Décompte Mortel – Derrière le Cimetière</sub-title>
-    <desc lang="fr">Les enquêteurs retracent les 24 dernières heures de la victime pour résoudre des homicides complexes.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="crime-history-fra" start="20261227143301 +0000" stop="20261227152501 +0000">
-    <title lang="fr">Décompte Mortel</title>
-    <sub-title lang="fr">S01 : E18 Décompte Mortel – Spirale Incontrôlable</sub-title>
-    <desc lang="fr">Les enquêteurs retracent les 24 dernières heures de la victime pour résoudre des homicides complexes.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="crime-history-fra" start="20261227152501 +0000" stop="20261227161701 +0000">
-    <title lang="fr">Décompte Mortel</title>
-    <sub-title lang="fr">S01 : E19 Décompte Mortel – Cible Désignée</sub-title>
-    <desc lang="fr">Les enquêteurs retracent les 24 dernières heures de la victime pour résoudre des homicides complexes.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="crime-history-fra" start="20261227161701 +0000" stop="20261227171001 +0000">
-    <title lang="fr">Décompte Mortel</title>
-    <sub-title lang="fr">S01 : E15 Décompte Mortel – Les Nuits sans Pardon</sub-title>
-    <desc lang="fr">Les enquêteurs retracent les 24 dernières heures de la victime pour résoudre des homicides complexes.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="crime-history-fra" start="20261227171001 +0000" stop="20261227180701 +0000">
-    <title lang="fr">Cold Blood</title>
-    <sub-title lang="fr">S03 : E03 Cold Blood: Le meurtre qui a divisé Boston</sub-title>
-    <desc lang="fr">Cold Blood revient sur les lieux du crime pour proposer différentes théories et tenter de résoudre l’affaire.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="crime-history-fra" start="20261227180701 +0000" stop="20261227190401 +0000">
-    <title lang="fr">Cold Blood</title>
-    <sub-title lang="fr">S03 : E07 Cold Blood: Enfer mortel</sub-title>
-    <desc lang="fr">Cold Blood revient sur les lieux du crime pour proposer différentes théories et tenter de résoudre l’affaire.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
   <programme channel="crime-history-fra" start="20261227190401 +0000" stop="20261227200201 +0000">
     <title lang="fr">Cold Blood</title>
     <sub-title lang="fr">S03 : E09 Cold Blood: Une trahison brûlante</sub-title>
@@ -4697,48 +4235,6 @@
     <sub-title lang="fr">S06 : E09 Alliance Meurtrière: Une tromperie coûteuse</sub-title>
     <desc lang="fr">Alesia Warrior et Darell Rodgers tuent le mari d’Alesia, mais un plan raté les pousse à tromper la police.</desc>
     <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="crime-scene-tv-fra" start="20261227132736 +0000" stop="20261227141935 +0000">
-    <title lang="fr">Soko Kitzbuehel | FR</title>
-    <sub-title lang="fr">S19 : E08 Soko Kitzbuehel | FR</sub-title>
-    <desc lang="fr">Alors que Lukas et Nina se rendent sur les lieux d'une noyade, Kroisi file rejoindre Tobias qui a besoin qu'il l'emmène d'urgence à Innsbruck pour un passer un examen.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="crime-scene-tv-fra" start="20261227141935 +0000" stop="20261227151132 +0000">
-    <title lang="fr">Soko Kitzbuehel | FR</title>
-    <sub-title lang="fr">S19 : E09 Soko Kitzbuehel | FR</sub-title>
-    <desc lang="fr">Lukas et Nina enquêtent sur la mort d'un prospecteur qui avait trouvé des émeraudes dans la mine exploitée avec son frère.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="crime-scene-tv-fra" start="20261227151132 +0000" stop="20261227160338 +0000">
-    <title lang="fr">Soko Kitzbuehel | FR</title>
-    <sub-title lang="fr">S19 : E10 Soko Kitzbuehel | FR</sub-title>
-    <desc lang="fr">Les chasseurs d'OVNI se rassemblent à Kitzbühel depuis un certain temps et espèrent être enfin contactés par les extraterrestres.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="crime-scene-tv-fra" start="20261227160338 +0000" stop="20261227165537 +0000">
-    <title lang="fr">Soko Kitzbuehel | FR</title>
-    <sub-title lang="fr">S19 : E11 Soko Kitzbuehel | FR</sub-title>
-    <desc lang="fr">La comtesse et Hannes tombent nez-à-nez sur le cadavre d'un jeune homme, mort par strangulation, lors d'une promenade matinale dans le parc.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="crime-scene-tv-fra" start="20261227165537 +0000" stop="20261227174521 +0000">
-    <title lang="fr">Soko Kitzbuehel | FR</title>
-    <sub-title lang="fr">S19 : E12 Soko Kitzbuehel | FR</sub-title>
-    <desc lang="fr">Karl Konig, un ancien joueur de tennis professionnel devenu professeur, est assassiné dans un club de tennis.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="crime-scene-tv-fra" start="20261227174521 +0000" stop="20261227183739 +0000">
-    <title lang="fr">Soko Kitzbuehel | FR</title>
-    <sub-title lang="fr">S19 : E13 Soko Kitzbuehel | FR</sub-title>
-    <desc lang="fr">Lukas reçoit un e-mail anonyme contenant la vidéo d'un adolescent vraisemblablement mort.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="crime-scene-tv-fra" start="20261227183739 +0000" stop="20261227192716 +0000">
-    <title lang="fr">Soko Kitzbuehel | FR</title>
-    <sub-title lang="fr">S20 : E01 Soko Kitzbuehel | FR</sub-title>
-    <desc lang="fr">Richard Krimmler, bijoutier de renom et un ami de la comtesse est cambriolé un soir, alors qu'il est présent à son domicile accompagné de sa femme et de ses enfants.</desc>
-    <category lang="fr">Séries</category>
   </programme>
   <programme channel="crime-scene-tv-fra" start="20261227192716 +0000" stop="20261227201501 +0000">
     <title lang="fr">Soko Kitzbuehel | FR</title>
@@ -5112,42 +4608,6 @@
     <desc lang="fr">Jo et Ben enquêtent sur la mort d'un jeune homme qui participait à une convention sur le crime, à Linz. Ce dernier appartenait à une groupe de détectives amateurs qui enquêtaient sur une affaire ayant remué la ville il y a des années : l'Éventreur de Linz.</desc>
     <category lang="fr">Séries</category>
   </programme>
-  <programme channel="deutsche-welle-eng" start="20261227140000 +0000" stop="20261227150000 +0000">
-    <title lang="fr">DW</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="deutsche-welle-eng" start="20261227150000 +0000" stop="20261227160000 +0000">
-    <title lang="fr">DW</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="deutsche-welle-eng" start="20261227160000 +0000" stop="20261227170000 +0000">
-    <title lang="fr">DW</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="deutsche-welle-eng" start="20261227170000 +0000" stop="20261227180000 +0000">
-    <title lang="fr">DW</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="deutsche-welle-eng" start="20261227180000 +0000" stop="20261227190000 +0000">
-    <title lang="fr">DW</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="deutsche-welle-eng" start="20261227190000 +0000" stop="20261227200000 +0000">
-    <title lang="fr">DW</title>
-    <sub-title lang="fr"></sub-title>
-    <desc lang="fr"></desc>
-    <category lang="fr">Actualités</category>
-  </programme>
   <programme channel="deutsche-welle-eng" start="20261227200000 +0000" stop="20261227210000 +0000">
     <title lang="fr">DW</title>
     <sub-title lang="fr"></sub-title>
@@ -5460,24 +4920,6 @@
     <desc lang="fr"></desc>
     <category lang="fr">Actualités</category>
   </programme>
-  <programme channel="enquetes-de-choc-fast-media" start="20261227133433 +0000" stop="20261227150926 +0000">
-    <title lang="fr">Urgences</title>
-    <sub-title lang="fr">S01 : E08 Pompier, les héros du quotidien</sub-title>
-    <desc lang="fr">Le quotidien des pompiers, ces hommes et ces femmes qui risquent leur vie pour sauver celle des autres</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="enquetes-de-choc-fast-media" start="20261227150926 +0000" stop="20261227164733 +0000">
-    <title lang="fr">Sécurité</title>
-    <sub-title lang="fr">S02 : E01 Chauffards sous haute surveillance</sub-title>
-    <desc lang="fr">Radars, course poursuite, et arrestations musclées, tout est mis en œuvre pour stopper les délinquants de la route.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="enquetes-de-choc-fast-media" start="20261227164733 +0000" stop="20261227195217 +0000">
-    <title lang="fr">Sécurité</title>
-    <sub-title lang="fr">S02 : E02 Vols à main armée : les nouveaux braqueurs</sub-title>
-    <desc lang="fr">Les braquages à main armée sont de plus en plus courants en France. Pharmacies, distributeurs automatiques de billets, fourgons blindés, les braqueurs vont toujours plus loin et mettent en danger la vie de dizaines de personnes.</desc>
-    <category lang="fr">Séries</category>
-  </programme>
   <programme channel="enquetes-de-choc-fast-media" start="20261227195217 +0000" stop="20261227214251 +0000">
     <title lang="fr">Armée</title>
     <sub-title lang="fr">S01 : E06 L'impitoyable sélection des commandos marines</sub-title>
@@ -5699,66 +5141,6 @@
     <sub-title lang="fr">S02 : E02 Vols à main armée : les nouveaux braqueurs</sub-title>
     <desc lang="fr">Les braquages à main armée sont de plus en plus courants en France. Pharmacies, distributeurs automatiques de billets, fourgons blindés, les braqueurs vont toujours plus loin et mettent en danger la vie de dizaines de personnes.</desc>
     <category lang="fr">Séries</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227140000 +0000" stop="20261227143000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227143000 +0000" stop="20261227150000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227150000 +0000" stop="20261227153000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227153000 +0000" stop="20261227160000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227160000 +0000" stop="20261227163000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227163000 +0000" stop="20261227170000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227170000 +0000" stop="20261227173000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227173000 +0000" stop="20261227180000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227180000 +0000" stop="20261227183000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227183000 +0000" stop="20261227190000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227190000 +0000" stop="20261227193000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="euronews-live-fra" start="20261227193000 +0000" stop="20261227200000 +0000">
-    <title lang="fr">Euronews EN DIRECT</title>
-    <desc lang="fr">La première chaîne européenne d'information internationale. Grâce à Rakuten TV, restez informé gratuitement 24/24 h et 7/7 j.</desc>
-    <category lang="fr">Actualités</category>
   </programme>
   <programme channel="euronews-live-fra" start="20261227200000 +0000" stop="20261227203000 +0000">
     <title lang="fr">Euronews EN DIRECT</title>
@@ -7270,48 +6652,6 @@
     <desc lang="fr">France 24 returns to places which featured in the news to see how local people are rebuilding their lives.</desc>
     <category lang="fr">Actualités</category>
   </programme>
-  <programme channel="homicide-fast-media" start="20261227132356 +0000" stop="20261227142028 +0000">
-    <title lang="fr">Cold Blood scènes de crime</title>
-    <sub-title lang="fr">S01 : E35 Cold Blood scènes de crime : Date de mort</sub-title>
-    <desc lang="fr">Un meurtre a été commis et, à mesure que les preuves s'accumulent, la confusion s'installe. La science médico-légale peut-elle révéler la vérité ?</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="homicide-fast-media" start="20261227142028 +0000" stop="20261227151701 +0000">
-    <title lang="fr">Cold Blood scènes de crime</title>
-    <sub-title lang="fr">S01 : E36 Cold Blood scènes de crime : Piétiné à mort</sub-title>
-    <desc lang="fr">Un meurtre a été commis et, à mesure que les preuves s'accumulent, la confusion s'installe. La science médico-légale peut-elle révéler la vérité ?</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="homicide-fast-media" start="20261227151701 +0000" stop="20261227161110 +0000">
-    <title lang="fr">The FBI Files</title>
-    <sub-title lang="fr">S01 : E23 The FBI Files : La zone d'exécution</sub-title>
-    <desc lang="fr">En 1991, la Safe Streets Task Force, une organisation conjointe du FBI et de la police métropolitaine de Washington D.C., commence à mener une enquête sur les activités violentes d'un gang local appelé le "K Street Crew". Les membres du gang sont soupçonnés d'être impliqués dans plusieurs homicides dans la région. Le FBI approche plusieurs témoins, dans l'espoir de les convaincre de témoigner contre les membres du gang. Sept témoins potentiels sont assassinés au cours de l'enquête. En 1996, un témoin qui revient dans le quartier pour assister à une fête est tué une semaine avant de témoigner contre le gang. Le FBI doit travailler avec diligence pour monter un dossier d'homicide contre un...</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="homicide-fast-media" start="20261227161110 +0000" stop="20261227170519 +0000">
-    <title lang="fr">The FBI Files</title>
-    <sub-title lang="fr">S01 : E24 The FBI Files : Une prise de pouvoir mortelle</sub-title>
-    <desc lang="fr">En juin 2000, deux hommes armés braquent une banque de Seattle, dans l'État de Washington, et s'enfuient à pied alors que des agents les poursuivent. L'un d'eux est tué lors d'une fusillade avec la police, l'autre s'échappe après avoir agressé une famille et s'être caché chez elle. La famille aide les agents du FBI à identifier l'homme, qui est soupçonné de plusieurs autres braquages. Les équipes du SWAT de Seattle, en collaboration avec le FBI, fouillent le domicile de la mère de l'assaillant et trouvent des munitions correspondant à celles utilisées lors du braquage de la banque. Les agents saisissent un certain nombre de documents chez l'homme qui non seulement l'impliquent dans un...</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="homicide-fast-media" start="20261227170519 +0000" stop="20261227175653 +0000">
-    <title lang="fr">Décompte Mortel</title>
-    <sub-title lang="fr">S01 : E17 Décompte Mortel: Bêtes Maléfiques</sub-title>
-    <desc lang="fr">Lorsque Genora Guillory est brutalement assassinée dans sa propre maison, les enquêteurs trouvent plusieurs suspects sur la chronologie des dernières 24 heures de la femme de Louisiane. Incapables de coincer qui que ce soit, l'affaire devient froide... jusqu'à ce qu'un témoin se manifeste avec l'histoire intérieure du 'meurtre parfait'.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="homicide-fast-media" start="20261227175653 +0000" stop="20261227184827 +0000">
-    <title lang="fr">Décompte Mortel</title>
-    <sub-title lang="fr">S01 : E18 Décompte Mortel: Hors de Contrôle</sub-title>
-    <desc lang="fr">Lorsque les pompiers d'Arlington, au Texas, éteignent les flammes d'un incendie d'appartement, ils découvrent les restes carbonisés de Missy Grubaugh, 19 ans. Plusieurs de ses collègues de restaurant sont bientôt sous surveillance, et les détectives doivent utiliser la chronologie pour déterminer lequel d'entre eux est le meurtrier.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="homicide-fast-media" start="20261227184827 +0000" stop="20261227193850 +0000">
-    <title lang="fr">Faits Divers Le Mag</title>
-    <sub-title lang="fr">S02 : E15 Faits Divers Le Mag : Un tueur à Perpignan - Le portrait de Jacques Mesrine par ses complices</sub-title>
-    <desc lang="fr">Ils nous intriguent, nous fascinent. Ils sont les révélateurs de nos passions et de nos pulsions. Ils éclairent souvent la part d'ombre qui existe en chaque être humain : les faits divers parlent de nous. Ils sont aussi le miroir de la société dans laquelle nous vivons. Cinquante-deux minutes d'enquêtes auprès des familles et des proches de tous les acteurs du drame. Témoignages exclusifs, documents, photos, vidéos, carnets de bord permettent aux journalistes-enquêteurs de Faits divers, de décrypter et analyser ces événements à travers quatre rubriques.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
   <programme channel="homicide-fast-media" start="20261227193850 +0000" stop="20261227202813 +0000">
     <title lang="fr">Faits Divers Le Mag</title>
     <sub-title lang="fr">S02 : E16 Faits Divers Le Mag : Frédérique, étudiante assassinée - Vol d'identité de son frère</sub-title>
@@ -7684,40 +7024,6 @@
     <desc lang="fr">En 1996, la police de Madison, en Géorgie, enquête sur le meurtre brutal d'une femme âgée retrouvée morte à coups de matraque dans une zone rurale à la périphérie de la ville. L'enquête met les autorités sur la piste des sadiques impitoyables John Esposito et Alicia Woodward.</desc>
     <category lang="fr">Divertissements</category>
   </programme>
-  <programme channel="into-crime" start="20261227124039 +0000" stop="20261227141815 +0000">
-    <title lang="fr">Gone Missing</title>
-    <desc lang="fr">Lorsque deux meilleurs amis disparaissent pendant les vacances de printemps, leurs mères tentent de les retrouver, tout en se rendant compte que leurs différents styles parentaux peuvent avoir conduit à ces disparitions.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="into-crime" start="20261227141815 +0000" stop="20261227151247 +0000">
-    <title lang="fr">Wicked attraction</title>
-    <sub-title lang="fr">S06 : E09 Wicked attraction</sub-title>
-    <desc lang="fr">Il analyse des cas où des pulsions malsaines poussent des personnes réelles à commettre des meurtres.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="into-crime" start="20261227151247 +0000" stop="20261227160719 +0000">
-    <title lang="fr">Wicked attraction</title>
-    <sub-title lang="fr">S06 : E09 Wicked attraction</sub-title>
-    <desc lang="fr">Il analyse des cas où des pulsions malsaines poussent des personnes réelles à commettre des meurtres.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="into-crime" start="20261227160719 +0000" stop="20261227164229 +0000">
-    <title lang="fr">Témoignages d'Expert</title>
-    <sub-title lang="fr">S02 : E04 Témoignages d'Expert</sub-title>
-    <desc lang="fr">Ashley John-Baptiste présente cette série documentaire criminelle diffusée en journée, qui explore les coulisses des enquêtes où des experts ont aidé à résoudre certaines des affaires criminelles majeures les plus complexes du Royaume-Uni.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="into-crime" start="20261227164229 +0000" stop="20261227171702 +0000">
-    <title lang="fr">Témoignages d'Expert</title>
-    <sub-title lang="fr">S02 : E04 Témoignages d'Expert</sub-title>
-    <desc lang="fr">Ashley John-Baptiste présente cette série documentaire criminelle diffusée en journée, qui explore les coulisses des enquêtes où des experts ont aidé à résoudre certaines des affaires criminelles majeures les plus complexes du Royaume-Uni.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="into-crime" start="20261227171702 +0000" stop="20261227190513 +0000">
-    <title lang="fr">Charles Manson : 40 ans après</title>
-    <desc lang="fr">Suivez Linda Kasabian, membre de la  famille  de Charles Manson, et son histoire jusqu'à ce qui s'est passé au Spahn's Movie Ranch et les derniers jours menant aux horribles meurtres de Tate/La Bianca en 1969.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
   <programme channel="into-crime" start="20261227190513 +0000" stop="20261227203113 +0000">
     <title lang="fr">Je dois tuer</title>
     <desc lang="fr">Dans une petite ville tranquille, un shérif essaie de séduire une veuve pacifiste qui ne supporte pas la vue des armes. Mais elle est confrontée à la violence lorsqu'un tueur s'installe chez elle pour assassiner le président des États-Unis en visite... </desc>
@@ -8071,60 +7377,6 @@
   <programme channel="into-crime" start="20261229223031 +0000" stop="20261230001044 +0000">
     <title lang="fr">All Cheerleaders Die</title>
     <desc lang="fr">Une fille rebelle recrute un groupe de pom-pom girls pour l'aider à faire tomber le capitaine de l'équipe de football de leur lycée, mais un événement surnaturel plonge les filles dans un tout autre combat.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227133108 +0000" stop="20261227140747 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S08 : E48 Les Anges - Saison 8 - Episode 48</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227140747 +0000" stop="20261227144539 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S07 : E33 Les Anges - Saison 7 - Episode 33</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227144539 +0000" stop="20261227152331 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S07 : E34 Les Anges - Saison 7 - Episode 34</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227152331 +0000" stop="20261227155946 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S08 : E22 Les Anges - Saison 8 - Episode 22</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227155946 +0000" stop="20261227163926 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S08 : E23 Les Anges - Saison 8 - Episode 23</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227163926 +0000" stop="20261227171545 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S08 : E24 Les Anges - Saison 8 - Episode 24</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227171545 +0000" stop="20261227175206 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S08 : E25 Les Anges - Saison 8 - Episode 25</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227175206 +0000" stop="20261227184320 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S10 : E08 Les Anges - Saison 10 - Episode 08</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
-    <category lang="fr">Divertissements</category>
-  </programme>
-  <programme channel="les-anges" start="20261227184320 +0000" stop="20261227193402 +0000">
-    <title lang="fr">Les Anges</title>
-    <sub-title lang="fr">S10 : E09 Les Anges - Saison 10 - Episode 09</sub-title>
-    <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
     <category lang="fr">Divertissements</category>
   </programme>
   <programme channel="les-anges" start="20261227193402 +0000" stop="20261227202611 +0000">
@@ -8607,30 +7859,6 @@
     <desc lang="fr">Suivez les aventures de candidats qui ont marque la telerealite en France ! Pendant plusieurs semaines, c’est dans les plus grandes villes du monde et dans une villa de star qu’ils tenteront de realiser leurs objectifs professionnels.</desc>
     <category lang="fr">Divertissements</category>
   </programme>
-  <programme channel="les-detectives-fr" start="20261227130351 +0000" stop="20261227144503 +0000">
-    <title lang="fr">Inspecteur Gently</title>
-    <sub-title lang="fr">S01 : E01 Épisode 1: Gently entre en jeu</sub-title>
-    <desc lang="fr">À la suite du meurtre de sa femme, l'inspecteur George Gently hésite à prendre sa retraite.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="les-detectives-fr" start="20261227144503 +0000" stop="20261227162734 +0000">
-    <title lang="fr">Inspecteur Gently</title>
-    <sub-title lang="fr">S01 : E02 Épisode 2: L'inconnu du champ</sub-title>
-    <desc lang="fr">Un corps non identifié et gravement brûlé est découvert près d'une base de la RAF en 1964.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="les-detectives-fr" start="20261227162734 +0000" stop="20261227180749 +0000">
-    <title lang="fr">Inspecteur Gently</title>
-    <sub-title lang="fr">S01 : E03 Épisode 3: La nuit du pilote</sub-title>
-    <desc lang="fr">le corps d'un riche homme d'affaires allemand est découvert dans le port.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="les-detectives-fr" start="20261227180749 +0000" stop="20261227191446 +0000">
-    <title lang="fr">The Missing</title>
-    <sub-title lang="fr">S01 : E01 Épisode 1: La Disparition</sub-title>
-    <desc lang="fr">Oliver Hughes disparaît en France; ses parents cherchent désespérément, aidés par le détective Baptiste.</desc>
-    <category lang="fr">Crime</category>
-  </programme>
   <programme channel="les-detectives-fr" start="20261227191446 +0000" stop="20261227202146 +0000">
     <title lang="fr">The Missing</title>
     <sub-title lang="fr">S01 : E02 Épisode 2: Le Suspect</sub-title>
@@ -8846,78 +8074,6 @@
     <sub-title lang="fr">S02 : E03 Épisode 3: Un Pasteur Pas Banal</sub-title>
     <desc lang="fr">Le village est en effervescence à cause du nouveau vicaire. James est de retour et il est toujours indécis.</desc>
     <category lang="fr">Crime</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227134734 +0000" stop="20261227141453 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E74 Terroir - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227141453 +0000" stop="20261227144219 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E281 Artisanat - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227144219 +0000" stop="20261227151115 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E322 Patrimoine - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227151115 +0000" stop="20261227154222 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E162 Patrimoine - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227154222 +0000" stop="20261227161057 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E80 Terroir - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227161057 +0000" stop="20261227163726 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E240 Artisanat - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227163726 +0000" stop="20261227170457 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E288 Artisanat - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227170457 +0000" stop="20261227173612 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E205 Gastronomie - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227173612 +0000" stop="20261227180241 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E255 Gastronomie - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227180241 +0000" stop="20261227183244 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E158 Patrimoine - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227183244 +0000" stop="20261227190111 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E71 Terroir - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="les-secrets-de-nos-regions" start="20261227190111 +0000" stop="20261227192910 +0000">
-    <title lang="fr">Les Secrets De Nos Régions</title>
-    <sub-title lang="fr">S01 : E83 Patrimoine - Les Secrets de Nos Régions</sub-title>
-    <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
-    <category lang="fr">documentaire</category>
   </programme>
   <programme channel="les-secrets-de-nos-regions" start="20261227192910 +0000" stop="20261227200012 +0000">
     <title lang="fr">Les Secrets De Nos Régions</title>
@@ -9579,48 +8735,6 @@
     <desc lang="fr">Découvrez la France sous toutes ses formes à travers des reportages sur la santé, la nature, l'histoire, l'évasion, le patrimoine, la gastronomie, les traditions et initiatives écologiques.</desc>
     <category lang="fr">documentaire</category>
   </programme>
-  <programme channel="mayday-air-disaster-channel-fra" start="20261227131101 +0000" stop="20261227140301 +0000">
-    <title lang="fr">Mayday : Catastrophe Aérienne</title>
-    <sub-title lang="fr">S09 : E04 Autorisé pour la catastrophe</sub-title>
-    <desc lang="fr">Une nuit chargée à l’aéroport international de Los Angeles, et le vol 1493 de US Air est en approche finale.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="mayday-air-disaster-channel-fra" start="20261227140301 +0000" stop="20261227145601 +0000">
-    <title lang="fr">Mayday : Catastrophe Aérienne</title>
-    <sub-title lang="fr">S04 : E07 Hors de vue</sub-title>
-    <desc lang="fr">Deux avions entrent en collision en plein vol et s’écrasent sur une paisible banlieue de Los Angeles.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="mayday-air-disaster-channel-fra" start="20261227145601 +0000" stop="20261227155001 +0000">
-    <title lang="fr">Mayday : Catastrophe Aérienne</title>
-    <sub-title lang="fr">S03 : E05 Erreur d’identité</sub-title>
-    <desc lang="fr">Un opérateur radar militaire identifie par erreur un avion civil approchant comme un F-14 ennemi.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="mayday-air-disaster-channel-fra" start="20261227155001 +0000" stop="20261227164301 +0000">
-    <title lang="fr">Mayday : Catastrophe Aérienne</title>
-    <sub-title lang="fr">S09 : E08 Fissures dans le système</sub-title>
-    <desc lang="fr">Le vol 101 se prépare au décollage dans les eaux au large de Miami Beach, en Floride.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="mayday-air-disaster-channel-fra" start="20261227164301 +0000" stop="20261227173501 +0000">
-    <title lang="fr">Mayday : Catastrophe Aérienne</title>
-    <sub-title lang="fr">S05 : E04 Attiser les flammes</sub-title>
-    <desc lang="fr">Pour découvrir la cause du crash du vol 295 de South African Airlines, il a fallu creuser en profondeur.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="mayday-air-disaster-channel-fra" start="20261227173501 +0000" stop="20261227182801 +0000">
-    <title lang="fr">Mayday : Catastrophe Aérienne</title>
-    <sub-title lang="fr">S10 : E05 Piste sur l’Hudson</sub-title>
-    <desc lang="fr">Le vol 1549 de United Airlines entre en collision avec un vol d’oiseaux.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="mayday-air-disaster-channel-fra" start="20261227182801 +0000" stop="20261227192201 +0000">
-    <title lang="fr">Mayday : Catastrophe Aérienne</title>
-    <sub-title lang="fr">S09 : E02 Silence alarmant</sub-title>
-    <desc lang="fr">Les pilotes se dirigent vers Phoenix, en Arizona, mais ils doivent d’abord trouver leur piste.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
   <programme channel="mayday-air-disaster-channel-fra" start="20261227192201 +0000" stop="20261227201501 +0000">
     <title lang="fr">Mayday : Catastrophe Aérienne</title>
     <sub-title lang="fr">S03 : E09 Train fou</sub-title>
@@ -9979,46 +9093,6 @@
     <title lang="fr">Mayday : Catastrophe Aérienne</title>
     <sub-title lang="fr">S07 : E04 À l’aveugle</sub-title>
     <desc lang="fr">L’une des collisions en plein vol les plus horrifiantes s’est produite au-dessus de l’Inde en 1996.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="nature-time-fr" start="20261227134055 +0000" stop="20261227140841 +0000">
-    <title lang="fr">Les mystères de l'est</title>
-    <sub-title lang="fr">S01 : E11 Invasion</sub-title>
-    <desc lang="fr">Examinez l'impact des espèces qui ont envahi la côte de Nouvelle-Écosse.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="nature-time-fr" start="20261227140841 +0000" stop="20261227150335 +0000">
-    <title lang="fr">Les gardiens de la nature</title>
-    <sub-title lang="fr">S01 : E01 Sauvetage d'éléphants</sub-title>
-    <desc lang="fr">Découvrez trois éléphants orphelins qui apprennent à survivre dans le bush.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="nature-time-fr" start="20261227150335 +0000" stop="20261227155824 +0000">
-    <title lang="fr">Les gardiens de la nature</title>
-    <sub-title lang="fr">S01 : E02 La horde de Camp Phoenix</sub-title>
-    <desc lang="fr">L'éléphant Tafika doit prendre une grande décision concernant son apprentissage.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="nature-time-fr" start="20261227155824 +0000" stop="20261227165302 +0000">
-    <title lang="fr">L'île aux chiens sauvages</title>
-    <desc lang="fr">Pay a visit to Starvation Island, where six wild dogs learn to hunt and survive.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="nature-time-fr" start="20261227165302 +0000" stop="20261227174939 +0000">
-    <title lang="fr">Mama Twiga dans le Jardin d'Eden</title>
-    <desc lang="fr">Découvrez la grâce et les dangers du monde sauvage auprès d'une girafe mère.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="nature-time-fr" start="20261227174939 +0000" stop="20261227184247 +0000">
-    <title lang="fr">Le grand bleu sauvage</title>
-    <sub-title lang="fr">S01 : E04 Le Bélize</sub-title>
-    <desc lang="fr">Découvrez la vie marine et les récifs coralliens de la barrière de corail du Bélize.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="nature-time-fr" start="20261227184247 +0000" stop="20261227193556 +0000">
-    <title lang="fr">Le grand bleu sauvage</title>
-    <sub-title lang="fr">S01 : E05 Cozumel</sub-title>
-    <desc lang="fr">Cozumel abrite coraux, poissons, mers turquoises et mystérieuses grottes sous-marines.</desc>
     <category lang="fr">documentaire</category>
   </programme>
   <programme channel="nature-time-fr" start="20261227193556 +0000" stop="20261227202903 +0000">
@@ -10399,66 +9473,6 @@
     <sub-title lang="fr">S01 : E08 Niagara</sub-title>
     <desc lang="fr">Un mur de 725 km de roches fossiles compte des merveilles sous-marines.</desc>
     <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227133001 +0000" stop="20261227140001 +0000">
-    <title lang="fr">News Hour</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227140001 +0000" stop="20261227143001 +0000">
-    <title lang="fr">The News</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227143001 +0000" stop="20261227150001 +0000">
-    <title lang="fr">The News</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227150001 +0000" stop="20261227153001 +0000">
-    <title lang="fr">News Hour</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227153001 +0000" stop="20261227160001 +0000">
-    <title lang="fr">News Hour</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227160001 +0000" stop="20261227163001 +0000">
-    <title lang="fr">The News</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227163001 +0000" stop="20261227170001 +0000">
-    <title lang="fr">The News</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227170001 +0000" stop="20261227173001 +0000">
-    <title lang="fr">News Hour</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227173001 +0000" stop="20261227180001 +0000">
-    <title lang="fr">News Hour</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227180001 +0000" stop="20261227183001 +0000">
-    <title lang="fr">The News</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227183001 +0000" stop="20261227190001 +0000">
-    <title lang="fr">The News</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="newsworld-fra" start="20261227190001 +0000" stop="20261227193001 +0000">
-    <title lang="fr">News Hour</title>
-    <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
-    <category lang="fr">Actualités</category>
   </programme>
   <programme channel="newsworld-fra" start="20261227193001 +0000" stop="20261227200001 +0000">
     <title lang="fr">News Hour</title>
@@ -10984,132 +9998,6 @@
     <title lang="fr">News</title>
     <desc lang="fr">Current news summaries and breaking stories about politics, business, health, sports, technology, and entertainment.</desc>
     <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227134419 +0000" stop="20261227140137 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E9 Pingu perd le pari | Pingu et sa coupe | La carte de Saint-Valentin de Pingi</sub-title>
-    <desc lang="fr">Pour se montrer, Pingu parie avec Pinga qu'il est meilleur qu'elle pour viser une boîte avec des balles. | Pingu est très mauvais lors de sa journée sportive. En aidant un ami lors de la dernière épreuve, Pingu gagne le premier prix. | Pingu est ravi de recevoir une carte de Saint-Valentin de Pingi.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227140137 +0000" stop="20261227141815 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E10 Pinga somnambule | Pingu fait des bonds | Le lapin perdu de Pinga</sub-title>
-    <desc lang="fr">Pingu doit surveiller Pinga lorsqu'elle marche en dormant hors de l'igloo et traverse les maisons des autres. | Pingu rebondit sur tout dans l'igloo, de son lit aux fauteuils. | Pingu taquine sa sœur et son lapin en peluche préféré tombe par la fenêtre.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227141815 +0000" stop="20261227143453 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E11 Le jour venteux de Pingu | Pingu veut voler | Pingu creuse un trou</sub-title>
-    <desc lang="fr">Pingu et Pinga étendent le linge. Quand une grosse rafale de vent emporte les serviettes, ils se lancent à leur poursuite. | Regarder une mouette voler donne envie à Pingu de voler. | Après que papa a déneigé son chariot, Pingu s'amuse un peu à creuser lui-même.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227143453 +0000" stop="20261227145131 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E12 Pingu finit le travail | Robby le snowboarder | L'aventure lunaire de Pingu</sub-title>
-    <desc lang="fr">Papa essaie de fabriquer une table mais passe son temps à éloigner Pingu de sa boîte à outils. | Pingu fait du snowboard avec Robby et souhaite être aussi doué pour les sauts que son ami. | Grand-père parle de la lune à Pingu, qui veut désespérément s'y rendre.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227145131 +0000" stop="20261227150809 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E13 Pingu et Pinga font du camping | Pinga a le hoquet | Tel père, tel Pingu</sub-title>
-    <desc lang="fr">Pingu et Pinga dorment sous une tente et Pingu essaie de lui faire peur. | Pinga a le hoquet et Pingu essaie de le faire partir en l'effrayant. | Pingu accompagne papa à la pêche et découvre que papa ne sait pas tout.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227150809 +0000" stop="20261227152447 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E14 Les sculptures de glace de Pingu | Le ballon de Pinga | Pingu et le groupe</sub-title>
-    <desc lang="fr">Tout le monde participe au concours de glace, sauf Pingu. | Pingu et papa essaient de gonfler un ballon, mais c'est dur. | Pingu et Pinga rendent maman folle en utilisant tout comme tambour.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227152447 +0000" stop="20261227154125 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E15 Pingu et la machine à tricoter | Les ombres du soir de Pingu | Pingu joue à chat</sub-title>
-    <desc lang="fr">Pingu veut utiliser la machine à tricoter de maman. Quand elle se repose, il en profite pour tricoter à toute vitesse ! | C'est l'heure du coucher, mais Pingu et Pinga jouent encore dehors. | Pingu et Pinga jouent à chat. Pingu croit s'être échappé, mais il se retrouve coincé.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227154125 +0000" stop="20261227155803 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E16 Pingu et les autocollants | Pingu et la sonnette | Le numéro d'équilibre de Pingu</sub-title>
-    <desc lang="fr">Pingu et Pinga trouvent des autocollants dans leur boîte de céréales et commencent à étiqueter des objets. | Pingu sait qu'il a des ennuis quand il casse la sonnette de l'igloo. | Robby est extrêmement doué pour faire tenir un poisson en équilibre sur le bout de son nez.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227155803 +0000" stop="20261227161518 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E17 Pingu se perd | Les crêpes de Pingu | Pingu qui pue</sub-title>
-    <desc lang="fr">Pingu fait tomber une bouteille de lait qui roule dans un ravin glacé. |Pingu fait des crêpes, mais la pâte vole partout en essayant de les retourner. | Maman sert de la bouillie de poisson pour le dîner – et Pingu n'aime pas du tout l'odeur !</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227161518 +0000" stop="20261227163233 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E18 Pingu et la boule de neige | Pingu et le tuyau | Pingu potier</sub-title>
-    <desc lang="fr">Pingu découvre que plus il fait rouler ses boules de neige, plus elles deviennent grosses. | Pingu utilise un tuyau et un entonnoir pour jouer des tours à sa famille et à ses amis. | Pingu essaie la poterie de son grand-père, mais ses créations sont moins réussies.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227163233 +0000" stop="20261227164948 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E19 Le nouveau chapeau de maman | Pingu et les déchets | L'académie de luge de Pingu</sub-title>
-    <desc lang="fr">Quand Pingu et Pinga jouent trop brutalement, ils abîment le nouveau chapeau de maman. | Pingu jette son emballage, tout le monde l'imite et le stand de snacks devient un dépotoir. | Pingu est un peu casse-cou quand il s'agit de faire de la luge.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227164948 +0000" stop="20261227170703 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E20 Le pauvre Pingu | Pinga dans une boîte | Pingu et le cadeau</sub-title>
-    <desc lang="fr">Pingu est jaloux de l'attention que reçoit sa sœur malade... alors il fait semblant d'être malade aussi ! | Pingu et Pinga décident de faire une blague surprise à maman en mettant Pinga dans une vieille boîte. | Pingu est invité à une fête d'anniversaire, mais il ne veut pas que Pinga vienne aussi.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227170703 +0000" stop="20261227172418 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E21 Pingu et le papier mâché | Pingu a mal au ventre | Pingu s'emballe</sub-title>
-    <desc lang="fr">Le professeur de Pingu montre à la classe comment fabriquer des formes en papier mâché, et Pingu et ses amis sont impressionnés. | Pingu ne peut pas se passer de ses en-cas au poisson préférés. | Papa donne une leçon de conduite à Pingu, mais Pingu casse accidentellement le levier de vitesse.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227172418 +0000" stop="20261227174133 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E22 Pingu et le magasin de jouets | Pingu et l'animal de l'école | Pingu chouchouté</sub-title>
-    <desc lang="fr">Pingu veut un nouveau jouet, mais maman refuse de lui en acheter lors de leurs courses. | Pingu est chargé de s'occuper de l'animal de compagnie de l'école. C'est un crabe grincheux qui n'aime pas Pingu. | Pingu sème le chaos lorsqu'il est obligé d'accompagner maman au salon de beauté.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227174133 +0000" stop="20261227175848 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E23 Pingu s'emmitoufle | Pingu et la flûte en poisson | Pingu jaloux</sub-title>
-    <desc lang="fr">Quand Pinga se cogne l'orteil, Pingu s'amuse beaucoup à bander son pied douloureux et à la faire rire. | Pingu trouve une flûte magique, mais personne ne semble apprécier ses bruits stridents... sauf les poissons ! | Pingi semble préférer jouer avec Pingo plutôt qu'avec Pingu.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227175848 +0000" stop="20261227181603 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E24 La grosse prise de Pingu | Pingu et les bretelles | Pingu et l'igloo quotidien</sub-title>
-    <desc lang="fr">Pingu promet d'attraper un GROS poisson pour maman, mais aux trous de pêche, il ne remonte que des déchets ! | Pingu teste l'élasticité des bretelles de grand-père en courant jusqu'à être propulsé en arrière. | Pingu obtient un travail de distribution de journaux et est impatient de commencer.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227181603 +0000" stop="20261227183318 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E25 Pingu et la peinture | Pingu et la nouvelle trottinette | Pingu fait des vagues</sub-title>
-    <desc lang="fr">Pingu renverse de la peinture rouge, déclenchant un chaos incontrôlable alors qu'il essayait de peindre. | Pingu voit une nouvelle trottinette mais Pingg l'achète en premier ! | Pingu veut impressionner ses amis en plongeant, mais découvre que ce n'est pas si facile que ça !</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227183318 +0000" stop="20261227185033 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S2:E26 Pingu et l'abominable homme des neiges | Pingu Boogaloo | Pingu et l'avion à élastiques</sub-title>
-    <desc lang="fr">Pingu veut faire croire à Pinga qu'un abominable homme des neiges est en liberté en Antarctique. | Pingu entend une nouvelle chanson à la radio et n'arrive pas à s'en lasser. | L'ami de Pingu apporte un avion à élastique à l'école et Pingu remplace l'élastique pour que l'avion vole plus loin.</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227185033 +0000" stop="20261227191238 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S3:E1 Épisode 1</sub-title>
-    <desc lang="fr">Pingu prépare un festin ! | Attention où tu mets les pieds, Pingu ! | Les règles de baby-sitting de Pingu</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227191238 +0000" stop="20261227193443 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S3:E2 Épisode 2</sub-title>
-    <desc lang="fr">Pingu le boulanger | Pingu le super remplaçant | Pingu à votre service</desc>
-    <category lang="fr">Enfants</category>
-  </programme>
-  <programme channel="pingu-rakuten-tv" start="20261227193443 +0000" stop="20261227195648 +0000">
-    <title lang="fr">Pingu</title>
-    <sub-title lang="fr">S3:E3 Épisode 3</sub-title>
-    <desc lang="fr">Pingu fait le plein d'énergie | Ouste ! | Pingu le héros !</desc>
-    <category lang="fr">Enfants</category>
   </programme>
   <programme channel="pingu-rakuten-tv" start="20261227195648 +0000" stop="20261227201853 +0000">
     <title lang="fr">Pingu</title>
@@ -12059,43 +10947,6 @@
     <desc lang="fr">Les parents de Pingu vont à un concert | Pingu fait des rêves | Pingu chez le médecin</desc>
     <category lang="fr">Enfants</category>
   </programme>
-  <programme channel="terra-mater-wild-fr" start="20261227130238 +0000" stop="20261227140341 +0000">
-    <title lang="fr">Chats sauvages</title>
-    <sub-title lang="fr">S01 : E01 My European Cats</sub-title>
-    <desc lang="fr">Grâce aux efforts de conservation, certains félins européens échappent à l’extinction tandis que d’autres apprennent à vivre aux côtés des humains.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="terra-mater-wild-fr" start="20261227140341 +0000" stop="20261227150356 +0000">
-    <title lang="fr">Chats sauvages</title>
-    <sub-title lang="fr">S01 : E02 Wild Cats of Africa</sub-title>
-    <desc lang="fr">Des lions aux servals, découvrez des initiatives ingénieuses qui protègent les félins et favorisent leur coexistence avec les communautés locales.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="terra-mater-wild-fr" start="20261227150356 +0000" stop="20261227160436 +0000">
-    <title lang="fr">Billion Dollar Fish</title>
-    <desc lang="fr">Ses oeufs valent de l'or : le grand esturgeon du Danube survit depuis l'ère des dinosaures mais le commerce du caviar le pousse aujourd'hui au bord de l'extinction.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="terra-mater-wild-fr" start="20261227160436 +0000" stop="20261227170318 +0000">
-    <title lang="fr">Bird Brain</title>
-    <desc lang="fr">Les pies réussissent le test du miroir, les corneilles de Nouvelle-Calédonie fabriquent leurs propres outils : la recherche redéfinit l'intelligence des oiseaux, comparable à celle des grands singes.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="terra-mater-wild-fr" start="20261227170318 +0000" stop="20261227180153 +0000">
-    <title lang="fr">Circus of the Wild</title>
-    <desc lang="fr">Des macaques de Gibraltar aux loups de l'Arctique en passant par des éléphants qui envahissent un lodge : les animaux nous surprennent et nous font rire avec leurs facéties inattendues.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="terra-mater-wild-fr" start="20261227180153 +0000" stop="20261227190003 +0000">
-    <title lang="fr">Cuddly &amp; Wild: Adorable Animal Babies</title>
-    <desc lang="fr">Nés sous les tempêtes de la mer du Nord ou dans la neige, phoques gris et marcassins affrontent une première année impitoyable. Leur survie repose entièrement sur l'expérience de leurs parents.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
-  <programme channel="terra-mater-wild-fr" start="20261227190003 +0000" stop="20261227195850 +0000">
-    <title lang="fr">David Attenborough's Light On Earth</title>
-    <desc lang="fr">Des abysses aux forêts nocturnes, David Attenborough révèle les secrets des organismes lumineux. Lucioles, symbioses et anomalies génétiques : la nature s'illumine comme jamais auparavant.</desc>
-    <category lang="fr">documentaire</category>
-  </programme>
   <programme channel="terra-mater-wild-fr" start="20261227195850 +0000" stop="20261227205731 +0000">
     <title lang="fr">La vie de l'extrême</title>
     <sub-title lang="fr">S01 : E01 Wet &amp; Dry</sub-title>
@@ -12367,24 +11218,6 @@
     <desc lang="fr">Plus grand oiseau du monde, l'autruche ne vole pas mais court à 70 km/h et peut tuer d'un seul coup de patte. Ce documentaire suit six mois de sa vie fascinante en Afrique.</desc>
     <category lang="fr">documentaire</category>
   </programme>
-  <programme channel="the-reuters-60" start="20261227120001 +0000" stop="20261227140001 +0000">
-    <title lang="fr">Reuters Morning News</title>
-    <sub-title lang="fr">S01 : E01 Reuters Morning News</sub-title>
-    <desc lang="fr">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="the-reuters-60" start="20261227140001 +0000" stop="20261227160001 +0000">
-    <title lang="fr">Reuters Morning News</title>
-    <sub-title lang="fr">S01 : E01 Reuters Morning News</sub-title>
-    <desc lang="fr">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="the-reuters-60" start="20261227160001 +0000" stop="20261227180001 +0000">
-    <title lang="fr">Reuters Afternoon News</title>
-    <sub-title lang="fr">S01 : E02 Reuters Afternoon News</sub-title>
-    <desc lang="fr">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
-    <category lang="fr">Actualités</category>
-  </programme>
   <programme channel="the-reuters-60" start="20261227180001 +0000" stop="20261227200001 +0000">
     <title lang="fr">Reuters Afternoon News</title>
     <sub-title lang="fr">S01 : E02 Reuters Afternoon News</sub-title>
@@ -12558,78 +11391,6 @@
     <sub-title lang="fr">S01 : E03 Reuters Evening News</sub-title>
     <desc lang="fr">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
     <category lang="fr">Actualités</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227135953 +0000" stop="20261227142953 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E07 Fight To Survive | Adrift Part 1</sub-title>
-    <desc lang="fr">In what is regarded as one of greatest survival stories of the 20th Century, sailor Steven Callahan finds himself alone and adrift in a life raft after his boat, the Napoleon Solo sinks in the mid Atlantic.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227142953 +0000" stop="20261227145953 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E08 Fight To Survive | Adrift Part 2</sub-title>
-    <desc lang="fr">Facing starvation, dehydration and predators from the deep, sailor Steven Callahan fights to survive not only the physical hardships, but also the mental and emotional strain of being adrift and alone in a disintegrating life raft.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227145953 +0000" stop="20261227152953 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E09 Fight To Survive | Nightmare Canyon Pt. 1</sub-title>
-    <desc lang="fr">Justin and Jeremy Harris' weekend decent into a remote Utah canyon becomes a survival nightmare when Justin severely breaks his leg. As night fast approaches and temperatures drop below freezing, how will these two brothers survive?</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227152953 +0000" stop="20261227155923 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E10 Fight To Survive | Nightmare Canyon Pt. 2</sub-title>
-    <desc lang="fr">Justin and Jeremy Harris&amp;apos; weekend descent into a remote Utah canyon becomes a survival nightmare when Justin severely breaks his leg. As night fast approaches and temperatures drop below freezing, how will these two brothers survive?</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227155923 +0000" stop="20261227162923 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E11 Fight To Survive | Under the Desert Sun</sub-title>
-    <desc lang="fr">Ed Rosenthal set out for a short hike in Joshua Tree National Park, but in the heat of the day he became turned around and lost. His six-day ordeal of survival in blazing temperatures with no food or water is nothing short of miraculous.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227162923 +0000" stop="20261227165853 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E12 Fight To Survive | Lightning Strike</sub-title>
-    <desc lang="fr">A bass fishing trip goes horribly wrong when a bolt of lightning strikes their boat, leaving Seventeen-year-old Christian Neal burned and unconscious and his father Gabe blown into the water and paralyzed. It will take a miracle to save them.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227165853 +0000" stop="20261227172853 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E01 Fight To Survive | Ken Henderson Story</sub-title>
-    <desc lang="fr">Tragedy strikes as best friends Ed Cohen and Ken Henderson are stranded adrift in hostile waters.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227172853 +0000" stop="20261227175823 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E02 Fight To Survive | Jamey Mosch</sub-title>
-    <desc lang="fr">Follow hunter Jamey Mosch into the Florida everglades as his hunting trips turns into a four day nightmare.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227175823 +0000" stop="20261227182823 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E03 Fight To Survive | A River's Grasp</sub-title>
-    <desc lang="fr">In an isolated mountain river, Fisherman Dean Ririe becomes hopelessly trapped under a boulder in water up to his neck. In icy waters that should kill a man, Dean fights for his life miles from help.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227182823 +0000" stop="20261227185823 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E04 Fight To Survive | Trapped in a Glacier</sub-title>
-    <desc lang="fr">While hiking alone deep in Glacier National Park, Ted Porter plummets into an icy glacial crevasse.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227185823 +0000" stop="20261227192753 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E05 Fight To Survive | Stranded in the Alaska Wilderness Part 1</sub-title>
-    <desc lang="fr">Hunters Adrian Knopps and Garrett Hagen venture into the remotest part of Alaska's Misty Fjord, hunting Moose and Bear. After a successful hunt Adrian finds himself trapped by a twenty foot tidal surge after Garrett fails to return with the skiff.</desc>
-    <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="weather-spy-new" start="20261227192753 +0000" stop="20261227195653 +0000">
-    <title lang="fr">Fight to Survive</title>
-    <sub-title lang="fr">S01 : E06 Fight To Survive | Stranded in the Alaska Wilderness Part 2</sub-title>
-    <desc lang="fr">After a successful hunt., Adrian Knopps' hunting partner disappears taking their bear out to the boat. Now Adrian finds himself stranded on a tidal flat surround by bears and wolf packs and with massive storm bearing down on him. How will he survive?</desc>
-    <category lang="fr">Télévision lente</category>
   </programme>
   <programme channel="weather-spy-new" start="20261227195653 +0000" stop="20261227202653 +0000">
     <title lang="fr">Fight to Survive</title>
@@ -13050,77 +11811,6 @@
     <title lang="fr">WeatherSpy</title>
     <desc lang="fr">WeatherSpy</desc>
     <category lang="fr">Télévision lente</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227133849 +0000" stop="20261227143057 +0000">
-    <title lang="fr">	Winx : Royaumes glacés</title>
-    <desc lang="fr">Du royaume gelé de Domino à de nouveaux mondes, les Winx bravent des dangers et percent des secrets.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227143057 +0000" stop="20261227145823 +0000">
-    <title lang="fr">L'alliance improbable</title>
-    <sub-title lang="fr">S02 : E17 Winx Club</sub-title>
-    <desc lang="fr">Mirta conduit les Winx à Tour Nuage pour protéger une partie du Codex.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227145823 +0000" stop="20261227152558 +0000">
-    <title lang="fr">Au coeur du danger.</title>
-    <sub-title lang="fr">S02 : E18 Winx Club</sub-title>
-    <desc lang="fr">Les Trix attaquent Tour Nuage pour s’emparer d’une partie du Codex.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227152558 +0000" stop="20261227155401 +0000">
-    <title lang="fr">Un espion dans l'ombre</title>
-    <sub-title lang="fr">S02 : E19 Winx Club</sub-title>
-    <desc lang="fr">Avalon ensorcelle Bloom pour qu’elle vole le Codex d’Alféa.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227155401 +0000" stop="20261227162141 +0000">
-    <title lang="fr">Le Village des Pixie</title>
-    <sub-title lang="fr">S02 : E20 Winx Club</sub-title>
-    <desc lang="fr">Empoisonné, Avalon a besoin d’un remède provenant du village des Pixies.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227162141 +0000" stop="20261227164906 +0000">
-    <title lang="fr">Le Pouvoir de Charmix</title>
-    <sub-title lang="fr">S02 : E21 Winx Club</sub-title>
-    <desc lang="fr">En vacances avec les Spécialistes, Stella et Musa obtiennent leur Charmix.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227164906 +0000" stop="20261227171628 +0000">
-    <title lang="fr">L'Attaque des Trix</title>
-    <sub-title lang="fr">S02 : E22 Winx Club</sub-title>
-    <desc lang="fr">Les Trix attaquent, mais Layla et Tecna obtiennent leur Charmix.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227171628 +0000" stop="20261227174426 +0000">
-    <title lang="fr">Moment de verité</title>
-    <sub-title lang="fr">S02 : E23 Winx Club</sub-title>
-    <desc lang="fr">Flora soigne la Fleur de Vie tandis que Bloom est enlevée.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227174426 +0000" stop="20261227181156 +0000">
-    <title lang="fr">La Prisonnière du Donjon</title>
-    <sub-title lang="fr">S02 : E24 Winx Club</sub-title>
-    <desc lang="fr">Les Winx, les Pixies et les héros partent sauver Bloom.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227181156 +0000" stop="20261227183940 +0000">
-    <title lang="fr">Face à face</title>
-    <sub-title lang="fr">S02 : E25 Winx Club</sub-title>
-    <desc lang="fr">Les Winx et les héros poursuivent leur route vers le Repaire des Ombres.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227183940 +0000" stop="20261227190741 +0000">
-    <title lang="fr">Le Dernier Combat</title>
-    <sub-title lang="fr">S02 : E26 Winx Club</sub-title>
-    <desc lang="fr">Darkar entre dans le royaume de Realix pour s’emparer du Pouvoir Ultime.</desc>
-    <category lang="fr">Family</category>
-  </programme>
-  <programme channel="winx-club-fr" start="20261227190741 +0000" stop="20261227193547 +0000">
-    <title lang="fr">Le Bal De La Princesse</title>
-    <sub-title lang="fr">S03 : E01 Winx Club</sub-title>
-    <desc lang="fr">Les Trix réveillent Valtor, tandis que Layla doit retourner d’urgence chez elle.</desc>
-    <category lang="fr">Family</category>
   </programme>
   <programme channel="winx-club-fr" start="20261227193547 +0000" stop="20261227200429 +0000">
     <title lang="fr">La Marque De Valtor</title>
